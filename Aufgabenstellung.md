@@ -1,5 +1,3 @@
-#Aufgabenstellung
-
 ### Online Modulhandbuch
 Im Modulhandbuch werden die Beschreibungen für Veranstaltungen angegeben. Die Beschreibungen werden von den Dozierenden angelegt und werden von einer Verantwortlichen geprüft und dann freigeschaltet.
 
